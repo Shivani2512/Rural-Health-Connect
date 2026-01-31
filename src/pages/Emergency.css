@@ -1,0 +1,241 @@
+.emergency {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+.back-btn {
+  background: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin: 20px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 10;
+}
+
+.container {
+  width: 100%;
+  margin: 0;
+  background: white;
+  border-radius: 0;
+  padding: 60px 40px 40px 40px;
+  box-shadow: none;
+  flex: 1;
+}
+
+.container h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.container > p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.emergency-setup {
+  text-align: center;
+}
+
+.emergency-info {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.emergency-info h2 {
+  color: #fa709a;
+  margin-bottom: 10px;
+}
+
+.emergency-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.feature {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 4px solid #fa709a;
+}
+
+.feature h3 {
+  color: #fa709a;
+  margin-bottom: 8px;
+}
+
+.feature p {
+  color: #666;
+  font-size: 13px;
+  margin: 0;
+}
+
+.emergency-btn-large {
+  width: 100%;
+  padding: 20px;
+  background: #ff3333;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 20px;
+  animation: pulse 2s infinite;
+}
+
+.emergency-btn-large:hover {
+  background: #e60000;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(255, 51, 51, 0.7); }
+  70% { box-shadow: 0 0 0 20px rgba(255, 51, 51, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 51, 51, 0); }
+}
+
+.quick-contact {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.quick-btn {
+  padding: 12px 20px;
+  border: 2px solid #fa709a;
+  background: white;
+  color: #fa709a;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.quick-btn:hover {
+  background: #fa709a;
+  color: white;
+}
+
+.emergency-active {
+  text-align: center;
+}
+
+.alert-banner {
+  background: #ff3333;
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.alert-banner h2 {
+  margin: 0;
+  margin-bottom: 5px;
+}
+
+.alert-banner p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+.hospital-info-box {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+  text-align: left;
+  border-left: 4px solid #27ae60;
+}
+
+.hospital-info-box h3 {
+  color: #27ae60;
+  margin-bottom: 15px;
+}
+
+.hospital-details p {
+  color: #555;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.emergency-tracking {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+.emergency-tracking h3 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.tracking-status {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.status-item {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.status-icon {
+  font-size: 24px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.status-item p {
+  color: #555;
+  font-size: 13px;
+  margin: 0;
+}
+
+.emergency-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.contact-btn, .doctor-btn, .cancel-btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.contact-btn {
+  background: #667eea;
+  color: white;
+}
+
+.doctor-btn {
+  background: #27ae60;
+  color: white;
+}
+
+.cancel-btn {
+  background: #e74c3c;
+  color: white;
+}

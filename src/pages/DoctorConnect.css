@@ -1,0 +1,237 @@
+.doctor-connect {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+.back-btn {
+  background: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin: 20px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 10;
+}
+
+.container {
+  width: 100%;
+  margin: 0;
+  background: white;
+  border-radius: 0;
+  padding: 60px 40px 40px 40px;
+  box-shadow: none;
+  flex: 1;
+}
+
+.container h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.container > p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.doctors-list h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.doctor-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.doctor-info h3 {
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.specialty {
+  color: #f5576c;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.experience {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.rating {
+  color: #ff9800;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.fee {
+  color: #27ae60;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.response-time {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.response-time.available {
+  color: #27ae60;
+}
+
+.response-time.unavailable {
+  color: #e74c3c;
+}
+
+.connect-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #f5576c;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.connect-btn:hover:not(.disabled) {
+  background: #d63447;
+}
+
+.connect-btn.disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.chat-container {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.doctor-header {
+  background: #f5576c;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.doctor-header h2 {
+  margin: 0;
+}
+
+.doctor-header p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+.close-chat {
+  background: white;
+  color: #f5576c;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.chat-messages {
+  background: white;
+  border-radius: 8px;
+  padding: 15px;
+  height: 300px;
+  overflow-y: auto;
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.message {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.message.user {
+  justify-content: flex-end;
+}
+
+.message.doctor, .message.bot {
+  justify-content: flex-start;
+}
+
+.message-bubble {
+  background: #f5576c;
+  color: white;
+  padding: 12px 15px;
+  border-radius: 8px;
+  max-width: 70%;
+  word-wrap: break-word;
+}
+
+.message.doctor .message-bubble, .message.bot .message-bubble {
+  background: #e0e0e0;
+  color: #333;
+}
+
+.chat-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.chat-input button {
+  padding: 12px 25px;
+  background: #f5576c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.consultation-options {
+  display: flex;
+  gap: 10px;
+}
+
+.consultation-options button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  background: #667eea;
+  color: white;
+}
+
+.consultation-options button:hover {
+  opacity: 0.9;
+}

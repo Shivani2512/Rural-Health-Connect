@@ -1,0 +1,188 @@
+.symptom-checker {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+.back-btn {
+  background: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin: 20px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 10;
+}
+
+.container {
+  width: 100%;
+  margin: 0;
+  background: white;
+  border-radius: 0;
+  padding: 60px 40px 40px 40px;
+  box-shadow: none;
+  flex: 1;
+}
+
+.container h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.container > p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.search-bar-container {
+  margin-bottom: 25px;
+}
+
+.search-bar {
+  width: 100%;
+  padding: 14px 18px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.search-bar:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.search-bar::placeholder {
+  color: #999;
+}
+
+.no-results {
+  text-align: center;
+  padding: 30px;
+  color: #999;
+  font-size: 16px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.symptoms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.symptom-btn {
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.symptom-btn:hover {
+  border-color: #667eea;
+  background: #f0f4ff;
+}
+
+.symptom-btn.selected {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+.selected-count {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.check-btn {
+  width: 100%;
+  padding: 15px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.check-btn:hover {
+  background: #5568d3;
+}
+
+.result-box {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.care-section, .doctor-section {
+  margin-top: 20px;
+}
+
+.care-section h3, .doctor-section h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.care-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.care-section li {
+  padding: 8px 0;
+  padding-left: 25px;
+  position: relative;
+  color: #555;
+}
+
+.care-section li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #667eea;
+  font-weight: bold;
+}
+
+.emergency-btn, .doctor-btn {
+  margin-top: 15px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.emergency-btn {
+  background: #ff4444;
+  color: white;
+}
+
+.doctor-btn {
+  background: #667eea;
+  color: white;
+}
